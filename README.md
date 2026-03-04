@@ -4,6 +4,9 @@
 Soy estudiante de **Ingeniería en Sistemas Computacionales** en el **Instituto Tecnológico de Tijuana (ITT)**.  
 Actualmente trabajo en **Eaton Electrical** como **NPI Test Development Intern**, donde participo en proyectos de desarrollo y optimización de procesos de prueba.
 
+<img width="630" height="302" alt="image" src="https://github.com/user-attachments/assets/1e0d253b-e91b-409c-9029-c6fdac1eff00" />
+
+
 ---
 
 ## 🛠️ Tecnologías y Herramientas
@@ -24,6 +27,9 @@ Actualmente trabajo en **Eaton Electrical** como **NPI Test Development Intern**
 
 - **Automatización de Etiquetas y Trazabilidad**  
   Aplicación para gestionar etiquetas y trazabilidad en procesos de manufactura, mejorando control y eficiencia.
+
+<img width="474" height="279" alt="image" src="https://github.com/user-attachments/assets/91a92efa-ecc5-49c4-b548-1e7d48467ea2" />
+
 
 ---
 
